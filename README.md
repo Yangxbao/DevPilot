@@ -1,12 +1,10 @@
-# DevPilot · AI 研发协作与代码库分析平台
+<img src=".github/cover.svg" width="100%" alt="DevPilot — Java  /  FastAPI  /  Vue" />
 
-> 面向中小研发团队的自托管平台：**代码库导入与索引 → 关键词/语义混合检索 → 带证据引用的 AI 问答与 Bug 根因分析 → 缺陷任务闭环**，多用户权限与项目数据隔离。
->
-> 本项目由仓库所有者在 **AI 辅助下完成**，是一份真实、可运行、可测试的学习型工程作品。完成情况与未验证事项全部如实披露（见 [docs/learning/12-项目真实完成情况与个人贡献记录.md](docs/learning/12-项目真实完成情况与个人贡献记录.md)）。
+**DevPilot**　自托管的代码检索与缺陷协作平台。沿着回答中的文件路径和行号核对实现，再把分析结果转成缺陷任务。
 
-![Tech](https://img.shields.io/badge/Java-21-blue) ![Spring Boot](https://img.shields.io/badge/Spring%20Boot-3.5.x-6DB33F) ![FastAPI](https://img.shields.io/badge/FastAPI-0.115-009688) ![Vue](https://img.shields.io/badge/Vue-3.5-42B883) ![MySQL](https://img.shields.io/badge/MySQL-8.0-4479A1) ![License](https://img.shields.io/badge/License-MIT-green)
+[本地启动](#快速开始本地开发作者实际验证的路径)　·　[界面](#界面预览真实运行截图)　·　[验证](#验证)
 
----
+本项目使用 AI 辅助开发。详见[验证范围与贡献记录](docs/learning/12-项目真实完成情况与个人贡献记录.md)。
 
 ## 核心特性
 
